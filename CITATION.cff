@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Deltacos, please cite it as below."
+title: "Deltacos: naming lesions by comparing tiles with annotated examples, without training a classifier"
+type: software
+version: 1.0.0
+date-released: 2026-12-31
+authors:
+  - family-names: Mathevet
+    given-names: Rémi
+license: Apache-2.0
+repository-code: "https://github.com/RemiMathevet/deltacos"
+keywords:
+  - digital pathology
+  - few-shot learning
+  - nearest neighbours
+  - whole-slide imaging
