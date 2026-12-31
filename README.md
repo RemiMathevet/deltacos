@@ -2,6 +2,8 @@
 
 # Deltacos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25850559.svg)](https://doi.org/10.5281/zenodo.25850559)
+
 **Name the lesions of a slide from a few annotated examples, without training a classifier.**
 
 An encoder turns each tile into a vector. The tile is compared with two banks of annotated tiles:
